@@ -1,0 +1,22 @@
+/* layout.css: Background canvas, navigation bar, card spotlight, entrance animation, page switching */
+canvas#bg{position:fixed;inset:0;width:100%;height:100%;z-index:0;pointer-events:none}
+nav.top{position:sticky;top:0;z-index:10;background:var(--nav-bg);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);border-bottom:1px solid var(--nav-bd)}
+nav .in{max-width:1040px;margin:0 auto;padding:0 16px;height:56px;display:flex;align-items:center;justify-content:space-between}
+nav .brand{display:flex;align-items:center;gap:10px;color:var(--hero);font-weight:700;letter-spacing:-.01em;text-decoration:none}
+nav .brand img{display:block;width:32px;height:32px;border-radius:9px;box-shadow:0 0 0 1px rgba(150,175,255,.28),0 0 16px rgba(56,140,255,.3)}
+nav .brand i{width:10px;height:10px;border-radius:50%;background:linear-gradient(135deg,#38bdf8,#2b5bff);box-shadow:0 0 12px rgba(56,189,248,.8)}
+nav .links{display:flex;gap:4px}
+nav .links a{color:var(--nav-link);text-decoration:none;font-size:.9rem;padding:6px 12px;border-radius:8px;transition:color .15s,background .15s}
+nav .links a:hover{color:var(--nav-on);background:var(--nav-hov)}
+section::after{content:"";position:absolute;inset:0;border-radius:inherit;pointer-events:none;opacity:0;transition:opacity .3s;background:radial-gradient(380px circle at var(--mx,50%) var(--my,0),var(--spot),transparent 70%)}
+section:hover::after{opacity:1}
+main>section:nth-child(2){animation-delay:.08s}main>section:nth-child(3){animation-delay:.16s}main>section:nth-child(4){animation-delay:.24s}
+@keyframes rise{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:none}}
+button:hover{transform:translateY(-1px);box-shadow:0 6px 18px rgba(43,127,255,.45)}
+nav .brand{font-family:var(--serif);font-size:1.2rem;font-weight:600;letter-spacing:0}
+#gauge text{font-family:var(--serif);font-variant-numeric:lining-nums}
+.chartrow,.alert,.entry small,.gfoot,.err{font-feature-settings:"tnum"}
+main[hidden]{display:none}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+nav .links a[aria-current="page"]{color:var(--nav-on);background:var(--nav-cur)}
+@media(max-width:560px){nav .links a{padding:6px 9px;font-size:.85rem}nav .brand{font-size:1.05rem}}

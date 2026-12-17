@@ -1,0 +1,38 @@
+/* responsive.css: Phone, tablet and touch adjustments, reduced motion */
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+button,a,select,input,.dd-btn{touch-action:manipulation}
+button{white-space:nowrap}
+input{min-width:0}
+.row>div,.tset>div{min-width:0}
+.tset{align-items:end}
+nav.top{padding-top:env(safe-area-inset-top)}
+main{padding-bottom:calc(72px + env(safe-area-inset-bottom))}
+.chartrow{grid-template-columns:minmax(84px,34%) 1fr 56px}
+.cel-card{max-height:calc(100vh - 32px);overflow:auto}
+@media(max-height:560px){.cel-art{height:104px}.medal{width:80px;height:93px}.cel-card h2{font-size:1.4rem}.cel-share,.cel-share:hover{margin-top:14px}}
+@media(max-width:560px){
+  header{padding:44px 16px 26px}
+  main{padding-left:12px;padding-right:12px;gap:16px}
+  section{padding:20px 16px;border-radius:16px;-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px)}
+  .stat{padding:12px 14px}.stat b{font-size:1.6rem}
+  nav .in{padding:0 10px}
+  nav .navr{gap:2px}
+  nav .links{gap:0}
+  nav .links a{padding:0 8px;font-size:.84rem}
+}
+@media(max-width:360px){
+  nav .links a{padding:0 6px;font-size:.8rem}
+  nav .brand img{width:28px;height:28px}
+  .row{grid-template-columns:1fr}
+}
+@media(pointer:coarse){
+  nav .links a{display:inline-flex;align-items:center;min-height:40px}
+  nav .brand{min-height:44px}
+  .theme-btn,.theme-btn:hover,.theme-btn:active{width:40px;height:40px}
+  button.sm{min-height:40px;padding:8px 14px}
+  .linkbtn{padding:10px 0}
+  input,.dd-btn,.dd-btn:hover,.dd-btn:active{min-height:44px}
+  .dd-list li{padding:12px}
+  .modes button,.tctl button,.cel-share,.cel-close{min-height:44px}
+}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}html{scroll-behavior:auto}}

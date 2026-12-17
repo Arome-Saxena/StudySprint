@@ -1,0 +1,9 @@
+/* theme.css: Gauge theming and the light / dark toggle button */
+#gauge text{fill:var(--tx)}
+#gauge line:not([style]){stroke:var(--track)}
+.navr{display:flex;align-items:center;gap:8px}
+.theme-btn,.theme-btn:hover,.theme-btn:active{display:grid;place-items:center;width:36px;height:36px;padding:0;color:var(--tx);background:var(--ghost);border:1px solid var(--bd);border-radius:10px;box-shadow:none;transform:none;filter:none}
+.theme-btn:hover{background:var(--hov)}
+.theme-btn svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.theme-btn .i-moon,html[data-theme="light"] .theme-btn .i-sun{display:none}
+html[data-theme="light"] .theme-btn .i-moon{display:block}
