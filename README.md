@@ -1,8 +1,7 @@
 # 🚀 StudySprint — Smart Study Planner
+Plan Smarter. Study Better. Achieve More.
 
-\<p align="center">   \<strong>Plan Smarter. Study Better. Achieve More.\</strong> \</p>
-
-\<p align="center">   A smart, browser-based study planner that helps students organize their study sessions, track progress, build consistency, and achieve their academic goals. \</p>
+A smart, browser-based study planner that helps students organize their study sessions, track progress, build consistency, and achieve their academic goals.
 
 ---
 
@@ -126,7 +125,7 @@ You can now use StudySprint locally.
 
 ## 🌐 Live Application
 
-**Live Website:** 
+**Live Website:** https://arome-saxena.github.io/StudySprint/
 
 *If your GitHub Pages project is published under a repository-specific URL, use that complete URL instead.*
 
