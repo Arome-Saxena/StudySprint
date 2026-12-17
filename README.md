@@ -77,20 +77,6 @@ The application runs directly in the browser, requires no account or sign-up, an
 - Interactive interface elements.
 - Clean navigation and organized sections.
 
-## 🖥️ Screenshots
-
-### Main Dashboard
-
-
-
-### Study Coach
-
-
-
-### Mobile Experience
-
-
-
 ## 🛠️ Technology Stack
 
 | Technology           | Purpose                                 |
@@ -108,20 +94,6 @@ The application runs directly in the browser, requires no account or sign-up, an
 ## 🚀 Getting Started
 
 StudySprint runs directly in a modern web browser. No installation, backend server, or account is required.
-
-### Run Locally
-
-1. Clone this repository:
-
-   ```bash
-   git clone YOUR_REPOSITORY_URL
-   ```
-
-2. Open the downloaded project folder.
-
-3. Open `index.html` in your browser.
-
-You can now use StudySprint locally.
 
 ## 🌐 Live Application
 
