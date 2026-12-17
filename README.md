@@ -127,8 +127,9 @@ The project uses:
 - Google Fonts for typography.
 - AI assistance from ChatGPT and Claude for development support and documentation.
 
-All AI tools and other external resources used during development should be accurately disclosed in the project submission.
 
 ---
 
-\<p align="center">   \<strong>StudySprint 🎓\</strong>   \<br>   Plan Smarter. Study Better. Achieve More.   \<br>\<br>   Built to make learning more organized, productive, and consistent. \</p>
+StudySprint 🎓   
+Plan Smarter. Study Better. Achieve More.
+Built to make learning more organized, productive, and consistent.
