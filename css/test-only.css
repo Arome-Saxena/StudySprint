@@ -1,9 +1,0 @@
-/* test-only.css: TEST ONLY: styles for the Clear all data button. Delete this file for the final version. */
-/* TEST-ONLY START */
-.test-clear,.test-clear:hover{position:fixed;right:16px;bottom:16px;z-index:50;padding:8px 14px;font-size:.82rem;font-weight:600;color:#ffb4b4;background:rgba(60,12,20,.82);border:1px solid rgba(255,120,120,.4);border-radius:10px;box-shadow:0 6px 20px rgba(0,0,0,.4);transform:none;filter:none}
-.test-clear:hover{background:rgba(90,16,28,.92)}
-.test-clear.armed{color:#fff;background:#b42318;border-color:#ff8b8b}
-@media(max-width:560px){
-  .test-clear,.test-clear:hover{right:auto;left:10px;bottom:10px;padding:6px 10px;font-size:.72rem}
-}
-/* TEST-ONLY END */

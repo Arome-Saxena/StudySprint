@@ -1,9 +1,0 @@
-/* achievements.css: Achievement badges */
-.badges{display:grid;gap:12px;grid-template-columns:repeat(auto-fill,minmax(190px,1fr))}
-.badge{display:flex;gap:12px;align-items:flex-start;padding:12px 14px;border:1px solid var(--bd);border-radius:12px;background:var(--field);opacity:.6}
-.badge.on{opacity:1;background:var(--list-hi);border-color:var(--bdhover)}
-.badge .ico{flex:none;display:grid;place-items:center;width:30px;height:30px;border-radius:50%;border:1.5px dashed var(--mut);color:transparent;font-size:.9rem}
-.badge.on .ico{border:0;background:var(--grad);color:#fff}
-.badge b{display:block;font-family:var(--serif);font-size:.98rem;font-weight:600;line-height:1.25}
-.badge small{display:block;margin-top:2px;color:var(--mut);font-size:.8rem;line-height:1.35}
-.badge .bar{height:5px;margin-top:8px}
