@@ -89,7 +89,7 @@ The application runs directly in the browser, requires no account or sign-up, an
 | Git & GitHub         | Version control and project hosting     |
 | GitHub Pages         | Live application deployment             |
 
-**No frontend framework or external JavaScript library is required.**
+**Libraries:** no frontend framework or third-party JavaScript library is used. The charts, timer, router and background animation are written in plain HTML, CSS and vanilla JavaScript. The only external resource is Google Fonts (Inter and Inter Tight).
 
 ## 🚀 Getting Started
 
@@ -120,17 +120,35 @@ The objective of StudySprint is to help students move beyond simply counting stu
 
 By combining study tracking, progress visualization, goal management, revision reminders, and productivity tools, the application encourages students to understand their learning habits and make more informed decisions about their study routines.
 
-## 🧰 Development Tools & AI Disclosure
+## 🧰 Development Tools, Libraries & AI Disclosure
 
-The project uses:
+### Libraries and external resources
 
-- Visual Studio Code for development.
-- Git and GitHub for version control.
-- GitHub Pages for deployment.
-- Google Fonts (Inter, Inter Tight) for typography.
-- Visual style inspired by the Modal design system on Refero Styles (https://styles.refero.design/style/68c15685-5db9-4869-b71d-27240568c9d8).
-- AI assistance from ChatGPT and Claude for development support and documentation.
+| Item | Use |
+| ---- | --- |
+| Google Fonts (Inter, Inter Tight) | Typography |
+| *No other libraries or frameworks* | All logic, charts and animations are vanilla JavaScript |
 
+### Development tools
+
+| Tool | Use |
+| ---- | --- |
+| Visual Studio Code | Code editor |
+| Git & GitHub | Version control and repository hosting |
+| GitHub Pages | Live deployment |
+
+### AI tools used
+
+| AI tool | Use |
+| ------- | --- |
+| ChatGPT (GPT-5) | Development support and documentation |
+| Claude (Sonnet 4.6) | Development support and documentation |
+
+All AI-generated suggestions were reviewed, tested and edited by the author.
+
+### Design reference
+
+- Visual style inspired by the Modal design system on [Refero Styles](https://styles.refero.design/style/68c15685-5db9-4869-b71d-27240568c9d8).
 
 ---
 
